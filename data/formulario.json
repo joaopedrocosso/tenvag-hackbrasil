@@ -1,0 +1,15 @@
+{
+  "vagaId": "vaga-nimbus",
+  "portal": "Portal Exemplo (simulado dentro da aplicação)",
+  "perguntas": [
+    { "id": "nome", "rotulo": "Nome completo", "tipo": "texto", "origem": { "campo": "nome", "rotulo": "Perfil · Nome" } },
+    { "id": "email", "rotulo": "E-mail", "tipo": "texto", "origem": { "campo": "email", "rotulo": "Perfil · Contato" } },
+    { "id": "linkedin", "rotulo": "LinkedIn", "tipo": "texto", "origem": { "campo": "linkedin", "rotulo": "Perfil · Links" } },
+    { "id": "anos-react", "rotulo": "Quantos anos de experiência com React?", "tipo": "opcao", "opcoes": ["Menos de 1", "1 a 2", "3 a 4", "5 ou mais"], "origem": { "competencia": "React", "rotulo": "Experiência na Órbita Pagamentos (2024 a hoje)" } },
+    { "id": "remoto", "rotulo": "Tem disponibilidade para trabalho 100% remoto?", "tipo": "opcao", "opcoes": ["Sim", "Não"], "origem": { "campo": "modalidadesAceitas", "rotulo": "Perfil · Preferências" } },
+    { "id": "ingles", "rotulo": "Nível de inglês", "tipo": "opcao", "opcoes": ["Básico", "Intermediário", "Avançado", "Fluente"], "origem": { "campo": "idiomas", "rotulo": "Perfil · Idiomas" } },
+    { "id": "inicio", "rotulo": "Em quanto tempo pode começar?", "tipo": "texto", "origem": { "campo": "disponibilidadeInicio", "rotulo": "Perfil · Preferências" } },
+    { "id": "motivacao", "rotulo": "Por que você quer trabalhar na Nimbus Saúde?", "tipo": "aberta", "max": 600 },
+    { "id": "pretensao", "rotulo": "Qual sua pretensão salarial mensal (CLT)?", "tipo": "moeda", "origem": { "campo": "pretensaoSalarial", "rotulo": "Perfil · Pretensão" }, "motivoAusente": "Seu perfil não tem pretensão salarial. A Tenvag não inventa esse valor." }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "ficticio": true,
+  "nome": "Marina Lopes (persona fictícia)",
+  "titulo": "Desenvolvedora full-stack",
+  "nivel": "pleno",
+  "anosDeExperiencia": 3,
+  "cidade": "Belo Horizonte, MG",
+  "modalidadesAceitas": ["remoto", "híbrido"],
+  "modalidadePreferida": "remoto",
+  "email": "marina.demo@exemplo.com",
+  "telefone": "(31) 90000-0000",
+  "linkedin": "linkedin.com/in/persona-demo",
+  "github": "github.com/persona-demo",
+  "resumo": "Desenvolvedora full-stack com 3 anos de experiência construindo produtos web com React, Next.js, TypeScript e PostgreSQL. Gosto de transformar fluxos manuais em produtos simples, com testes e boa experiência de uso.",
+  "competencias": [
+    { "nome": "React", "anos": 3, "fonte": "exp-orbita" },
+    { "nome": "Next.js", "anos": 2, "fonte": "exp-orbita" },
+    { "nome": "TypeScript", "anos": 3, "fonte": "exp-orbita" },
+    { "nome": "PostgreSQL", "anos": 2, "fonte": "exp-vertice" },
+    { "nome": "Node.js", "anos": 2, "fonte": "exp-vertice" },
+    { "nome": "APIs REST", "anos": 3, "fonte": "exp-vertice" },
+    { "nome": "Testes automatizados", "anos": 2, "fonte": "exp-orbita" },
+    { "nome": "Git", "anos": 3, "fonte": "exp-vertice" },
+    { "nome": "Docker", "anos": 1, "fonte": "projeto-feira", "parcial": true },
+    { "nome": "Tailwind CSS", "anos": 2, "fonte": "exp-orbita" }
+  ],
+  "idiomas": [
+    { "idioma": "Português", "nivel": "nativo" },
+    { "idioma": "Inglês", "nivel": "intermediário" }
+  ],
+  "experiencias": [
+    {
+      "id": "exp-orbita",
+      "cargo": "Desenvolvedora full-stack",
+      "empresa": "Órbita Pagamentos (fictícia)",
+      "periodo": "2024 a hoje",
+      "descricao": "Painel de conciliação em Next.js e TypeScript usado por 40 times internos; reduziu de 2 dias para 3 horas o fechamento mensal. Testes com Vitest e Playwright."
+    },
+    {
+      "id": "exp-vertice",
+      "cargo": "Desenvolvedora júnior",
+      "empresa": "Vértice Logística (fictícia)",
+      "periodo": "2022 a 2024",
+      "descricao": "APIs REST em Node.js com PostgreSQL para rastreio de entregas; modelagem de dados e otimização de consultas."
+    }
+  ],
+  "projetos": [
+    {
+      "id": "projeto-feira",
+      "nome": "Feira Livre Online (projeto pessoal fictício)",
+      "descricao": "Marketplace de feirantes com Next.js, PostgreSQL e deploy em contêiner Docker."
+    }
+  ],
+  "formacao": {
+    "curso": "Análise e Desenvolvimento de Sistemas",
+    "instituicao": "Faculdade Exemplo (fictícia)",
+    "conclusao": 2022
+  },
+  "pretensaoSalarial": null,
+  "disponibilidadeInicio": "15 dias"
+}

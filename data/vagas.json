@@ -1,0 +1,72 @@
+[
+  {
+    "id": "vaga-nimbus",
+    "ficticia": true,
+    "titulo": "Desenvolvedor(a) Full-stack Pleno",
+    "empresa": "Nimbus Saúde (fictícia)",
+    "local": "Remoto · Brasil",
+    "modalidade": "remoto",
+    "nivel": "pleno",
+    "salario": "R$ 8.000 a R$ 10.500",
+    "fonte": "Portal Exemplo",
+    "publicada": "há 2 dias",
+    "candidaturaAutomatica": true,
+    "resumo": "Time de produto que constrói o agendamento online de consultas. Você vai evoluir o front em Next.js e as APIs em Node.js com PostgreSQL.",
+    "requisitos": [
+      { "nome": "React", "obrigatorio": true },
+      { "nome": "Next.js", "obrigatorio": true },
+      { "nome": "TypeScript", "obrigatorio": true },
+      { "nome": "PostgreSQL", "obrigatorio": true },
+      { "nome": "APIs REST", "obrigatorio": true },
+      { "nome": "Testes automatizados", "obrigatorio": false },
+      { "nome": "Docker", "obrigatorio": false },
+      { "nome": "AWS", "obrigatorio": false }
+    ]
+  },
+  {
+    "id": "vaga-trilho",
+    "ficticia": true,
+    "titulo": "Desenvolvedor(a) Front-end Pleno",
+    "empresa": "Trilho Educação (fictícia)",
+    "local": "Híbrido · São Paulo, SP",
+    "modalidade": "híbrido",
+    "nivel": "pleno",
+    "salario": "R$ 9.000 a R$ 11.000",
+    "fonte": "Portal Exemplo",
+    "publicada": "há 5 dias",
+    "candidaturaAutomatica": true,
+    "resumo": "Plataforma de cursos para professores. Busca liderança técnica no front, com foco em acessibilidade e design system.",
+    "requisitos": [
+      { "nome": "React", "obrigatorio": true },
+      { "nome": "TypeScript", "obrigatorio": true },
+      { "nome": "Design system", "obrigatorio": false },
+      { "nome": "Acessibilidade", "obrigatorio": false },
+      { "nome": "Liderança técnica", "obrigatorio": true },
+      { "nome": "Next.js", "obrigatorio": false },
+      { "nome": "Testes automatizados", "obrigatorio": false }
+    ]
+  },
+  {
+    "id": "vaga-ferro",
+    "ficticia": true,
+    "titulo": "Engenheiro(a) de Dados Pleno",
+    "empresa": "Ferro & Aço Indústria (fictícia)",
+    "local": "Híbrido · Contagem, MG",
+    "modalidade": "híbrido",
+    "nivel": "pleno",
+    "salario": "R$ 13.000 a R$ 16.000",
+    "fonte": "Portal Exemplo",
+    "publicada": "há 1 dia",
+    "candidaturaAutomatica": false,
+    "resumo": "Pipelines de dados de chão de fábrica com Spark e Airflow, modelagem dimensional e qualidade de dados.",
+    "requisitos": [
+      { "nome": "Python", "obrigatorio": true },
+      { "nome": "Spark", "obrigatorio": true },
+      { "nome": "Airflow", "obrigatorio": true },
+      { "nome": "Modelagem dimensional", "obrigatorio": true },
+      { "nome": "PostgreSQL", "obrigatorio": false },
+      { "nome": "APIs REST", "obrigatorio": false },
+      { "nome": "AWS", "obrigatorio": false }
+    ]
+  }
+]

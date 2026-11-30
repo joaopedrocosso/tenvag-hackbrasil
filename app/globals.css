@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --color-noite: #0e1712;
+  --color-casca: #18231d;
+  --color-marca: #14472f;
+  --color-marca-escura: #0f3524;
+  --color-menta: #a7d8b4;
+  --color-menta-clara: #e4f1e7;
+  --color-papel: #f7f5ef;
+  --color-superficie: #ffffff;
+  --color-linha: #e6e2d6;
+  --color-texto: #14181b;
+  --color-texto-2: #4a524e;
+  --color-texto-3: #6e7671;
+  --color-ambar: #fbf2e0;
+  --color-ambar-borda: #e8d3a8;
+  --color-ambar-texto: #7a5a1e;
+  --color-erro: #8c2f2f;
+  --color-erro-fundo: #f7ecec;
+  --font-serif: var(--font-instrument), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+}
+
+html,
+body {
+  background: var(--color-papel);
+  color: var(--color-texto);
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-marca);
+  outline-offset: 2px;
+}
+
+@keyframes subir {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes pulso {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+.anima-subir { animation: subir 0.3s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.anima-pulso { animation: pulso 1.2s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
